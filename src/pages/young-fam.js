@@ -60,7 +60,7 @@ const SecondPage = () => (
 
         <Accordion.Body>
             <Link to="https://www.biblegateway.com/passage/?search=1%20Chronicles%202-4&version=NLT;WEB;CJB" target="_blank">1 Chronicles 2-4</Link><br/>
-<Link to="https://www.biblegateway.com/passage/?search=1%20hronicles%201-4&version=NLT;WEB;CJB" target="_blank">2 Chronicles 1-4 (with recap from last week)</Link><br/>
+<Link to="https://www.biblegateway.com/passage/?search=1%20Chronicles%201-4&version=NLT;WEB;CJB" target="_blank">2 Chronicles 1-4 (with recap from last week)</Link><br/>
 
             <Link to="https://www.biblegateway.com/passage/?search=1%20Chronicles%205&version=NLT;WEB;CJB" target="_blank">1 Chronicles 5</Link>
 
