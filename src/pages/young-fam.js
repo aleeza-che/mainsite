@@ -52,6 +52,33 @@ const SecondPage = () => (
 
         
         <Accordion.Header>
+            Tuesday, December 1, 2026 - 1 Chronicles 6-8 / 1 Chronicles 9
+        </Accordion.Header>
+
+
+
+
+        <Accordion.Body>
+            <Link to="https://www.biblegateway.com/passage/?search=1%20Chronicles%206-8&version=NLT;WEB;CJB" target="_blank">1 Chronicles 6-8</Link><br/>
+<Link to="https://www.biblegateway.com/passage/?search=1%20Chronicles%205-8&version=NLT;WEB;CJB" target="_blank">2 Chronicles 5-8 (with recap from last week)</Link><br/>
+
+            <Link to="https://www.biblegateway.com/passage/?search=1%20Chronicles%209&version=NLT;WEB;CJB" target="_blank">1 Chronicles 9</Link>
+
+        </Accordion.Body>
+
+    </Accordion.Item>
+
+</Accordion>
+
+
+
+<Accordion>
+
+<Accordion.Item eventKey="0">
+
+
+        
+        <Accordion.Header>
             Tuesday, November 24, 2026 - 1 Chronicles 2-4 / 1 Chronicles 5
         </Accordion.Header>
 
