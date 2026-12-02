@@ -52,6 +52,28 @@ const SecondPage = () => (
 
         
         <Accordion.Header>
+Sessions are postponed until further notice.
+				  </Accordion.Header>
+
+
+
+
+        <Accordion.Body>
+
+        </Accordion.Body>
+
+    </Accordion.Item>
+
+</Accordion>
+
+
+<Accordion>
+
+<Accordion.Item eventKey="0">
+
+
+        
+        <Accordion.Header>
             Tuesday, December 1, 2026 - 1 Chronicles 6-8 / 1 Chronicles 9
         </Accordion.Header>
 
